@@ -1,6 +1,6 @@
-# drive-complex-work
+# Codex Task Pilot
 
-`drive-complex-work` is a Codex skill for turning complex requests into mature execution plans and driving them to verified completion.
+`codex-task-pilot-skill` is a Codex skill for turning complex requests into mature execution plans and driving them to verified completion.
 
 It is designed for requests such as:
 
@@ -48,7 +48,7 @@ The skill prepares and validates the reproduction setup, then creates a schedule
 Clone or copy this repository into your Codex skills directory so the final path is:
 
 ```text
-$CODEX_HOME/skills/drive-complex-work/SKILL.md
+$CODEX_HOME/skills/codex-task-pilot-skill/SKILL.md
 ```
 
 When `CODEX_HOME` is unset, the usual personal skills directory is `~/.codex/skills`.
@@ -58,7 +58,7 @@ When `CODEX_HOME` is unset, the usual personal skills directory is `~/.codex/ski
 Invoke it explicitly:
 
 ```text
-Use $drive-complex-work to plan and fully drive this task to a verified outcome.
+Use $codex-task-pilot-skill to plan and fully drive this task to a verified outcome.
 ```
 
 It may also trigger implicitly for complex end-to-end requests, including Chinese prompts containing expressions such as “完整推进”, “持续推进”, “设成目标”, or “定时跟进”.

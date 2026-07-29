@@ -1,9 +1,9 @@
 ---
-name: drive-complex-work
+name: codex-task-pilot-skill
 description: Plan and drive complex, multi-step work from an ambiguous request to a verified outcome. Use when the user asks Codex to take end-to-end ownership, fully推进 or 完整推进 a task, produce and execute a mature plan, keep working toward a defined goal, or arrange explicit long-running progress checks. Apply to work with multiple dependencies, meaningful uncertainty, costly rework, or several deliverables; do not trigger for simple questions or one-step edits.
 ---
 
-# Drive Complex Work
+# Codex Task Pilot
 
 Turn broad requests into executable work, select the lightest suitable execution mode, and keep advancing until the requested outcome is verified or a genuine blocker requires the user.
 

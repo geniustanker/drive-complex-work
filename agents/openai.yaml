@@ -1,4 +1,4 @@
 interface:
-  display_name: "Complex Work Driver"
+  display_name: "Codex Task Pilot"
   short_description: "Plan and drive complex work to completion"
-  default_prompt: "Use $drive-complex-work to plan and fully drive this task to a verified outcome."
+  default_prompt: "Use $codex-task-pilot-skill to plan and fully drive this task to a verified outcome."
