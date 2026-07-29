@@ -20,6 +20,20 @@ The skill first identifies the deliverable, constraints, dependencies, risks, an
 
 Goal creation and scheduled follow-up are used only when the user explicitly requests them and the corresponding Codex capability is available. The skill never claims to be working in the background unless a real persistent Goal or automation was successfully created.
 
+## Examples
+
+### Engineering project: create a Goal
+
+**Request:** “Build this service end to end. Make the plan yourself and keep advancing it across turns until the acceptance tests pass.”
+
+The skill inspects the repository, defines deliverables and acceptance tests, creates a persistent Goal because continued execution was explicitly requested, and advances the implementation phase by phase. It updates the plan as evidence changes and completes the Goal only after the required tests pass and the deliverables are handed off.
+
+### Experiment reproduction: schedule follow-up
+
+**Request:** “Reproduce this paper’s experiment. The remote training job will take several hours; check it every 30 minutes, diagnose failures, and report when the target metric is reached.”
+
+The skill prepares and validates the reproduction setup, then creates a scheduled follow-up because progress depends on a changing external job. Each check observes job state, logs, metrics, and failure signals. The schedule stops when the target metric is verified, the run fails in a way that needs user input, or a predefined timeout is reached. If the run can be watched to completion in the current session, the skill waits on that process instead of creating unnecessary recurring automation.
+
 ## Core behavior
 
 - Build plans around observable outcomes, not vague activities.
