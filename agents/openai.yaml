@@ -1,0 +1,4 @@
+interface:
+  display_name: "Complex Work Driver"
+  short_description: "Plan and drive complex work to completion"
+  default_prompt: "Use $drive-complex-work to plan and fully drive this task to a verified outcome."
